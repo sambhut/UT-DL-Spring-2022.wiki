@@ -56,9 +56,9 @@ The components of the objective function we are trying to optimize is
 2) Value function ( Tuned to approximate reward)
 3) Environment
 
-Clearly we cannot use backprop to optimize all the three at one go. 
+Clearly we cannot use backprop to optimize all the three at one go.
 
-So there are several tricks to use take gradient
+So there are several tricks to use take gradient and this section covers taking gradient on sampling
 
 1) Use expectation of all actions from the network. Lets say the output head of NN assigns probabilities to different actions, using Policy and value function , we can take expecation of probability of action and its rewards and optimize to choose the best action
 
