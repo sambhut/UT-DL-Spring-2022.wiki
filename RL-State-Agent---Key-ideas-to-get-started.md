@@ -73,7 +73,7 @@ There are techniques such as Model based learning , but it seems like those are 
 We will focus on Model free learning.
 In model free learning - we can eliminate taking the gradient by doing a small repurpose of objective function by so called - Log derivative trick. Great explanation in lecture video !!! 
 
-The intuition behind log derivative trick is - this will help us do some weighting of probablities - that we can understand the rate of change(derivative) with respect to the probability.
+The intuition behind log derivative trick is - this will help us do some weighting of probablities - that way the training can optimize or look at the rate of change(derivative) with respect to the probability.
 
 
 
