@@ -31,7 +31,7 @@ policy -> pi
 
 In this framework, agents interact with the environment by choosing actions based on their current state, which then leads to a new state and a corresponding reward and so on. T
 
-* POMDPS *- > Partially Observable Markov Decision Processes  extend MDPs by considering scenarios where the agent has incomplete or noisy observations of the environment. In context to SL, observations are like samples of image which we used in Howework 5,  it only gives partial information of state not the full state info.
+**POMDPS** - > Partially Observable Markov Decision Processes  extend MDPs by considering scenarios where the agent has incomplete or noisy observations of the environment. In context to SL, observations are like samples of image which we used in Howework 5,  it only gives partial information of state not the full state info.
 
 
 
