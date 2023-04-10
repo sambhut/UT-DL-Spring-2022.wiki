@@ -41,3 +41,33 @@ Neural network helps in approximating the state -> action trajectories. So we ca
 
 For instance in supertux game - the neural network does not have to look at all trajectories from start to finish to understand the policy.   It does need to see some trajectories - so after training certain trajectories, the policy starts to identify to pick the best action (left, right , forward, drift etc) for a given state. 
 
+
+
+# Howto's
+
+Below are sequence of Howtos which will help us speeden up the learning.
+
+# How does training work in RL 
+
+The things we learnt in SL such as backpropagation - we cannot direclty use in RL.  Mainly because the objective function in not differntiable.
+The components of the objective function we are trying to optimize is
+
+1) Policy function ( Tuned to approximaate best action)
+2) Value function ( Tuned to approximate reward)
+3) Environment
+
+Clearly we cannot use backprop to optimize all the three at one go. 
+
+So there are several tricks to use take gradient
+
+1) Use expectation of all actions from the network. Lets say the output head of NN assigns probabilities to different actions, using Policy and value function , we can take expecation of probability of action and its rewards and optimize to choose the best action
+
+2) Since there could be several actions , it would be hard to take gradient over all actions - so the lecture goes over Reparametaritzation trick - using mean and standard deviation , one could simplify the expecation.
+
+
+
+
+
+
+
+
