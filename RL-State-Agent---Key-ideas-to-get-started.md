@@ -47,7 +47,7 @@ For instance in supertux game - the neural network does not have to look at all 
 
 Below are sequence of Howtos which will help us speeden up the learning.
 
-# How does training work in RL 
+# How does training work in RL -Part a (Sampling)
 
 The things we learnt in SL such as backpropagation - we cannot direclty use in RL.  Mainly because the objective function in not differntiable.
 The components of the objective function we are trying to optimize is
@@ -65,7 +65,7 @@ So there are several tricks to use take gradient
 2) Since there could be several actions , it would be hard to take gradient over all actions - so the lecture goes over Reparametaritzation trick - using mean and standard deviation , one could simplify the expecation.
 
 
-
+# How does training work in RL -Part b (Environment)
 
 
 
