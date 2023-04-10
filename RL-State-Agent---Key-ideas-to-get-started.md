@@ -33,5 +33,9 @@ In this framework, agents interact with the environment by choosing actions base
 
 **POMDPS** - > Partially Observable Markov Decision Processes  extend MDPs by considering scenarios where the agent has incomplete or noisy observations of the environment. In context to SL, observations are like samples of image which we used in Howework 5,  it only gives partial information of state not the full state info.
 
+# Intuition - Why RL using NN ?
 
+one can use dynamic programming to compute MDPs and find the optimal policy or value function. However Dynamic programming involves looking at all the trajectories and identifying the policy which would give best reward. In an real world use case - this may be immpossible in case the trajectories are continous and is vast.
+
+Neural network helps in approximating the state -> action trajectories. So we can train the NN to generalize well on certain finite amount of State and  action pair and we expect that to start approximating and picking the best trajectory instead of looking at the full distribution.
 
