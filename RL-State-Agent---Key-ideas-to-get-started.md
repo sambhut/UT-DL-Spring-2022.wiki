@@ -39,3 +39,5 @@ one can use dynamic programming to compute MDPs and find the optimal policy or v
 
 Neural network helps in approximating the state -> action trajectories. So we can train the NN to generalize well on certain finite amount of State and  action pair and we expect that to start approximating and picking the best trajectory instead of looking at the full distribution.
 
+For instance in supertux game - the neural network does not have to look at all trajectories from start to finish to understand the policy.   It does need to see some trajectories - so after training certain trajectories, the policy starts to identify to pick the best action (left, right , forward, drift etc) for a given state. 
+
