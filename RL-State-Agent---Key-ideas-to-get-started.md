@@ -78,12 +78,19 @@ Key points:
 **Expected reward** = Sum of all Action-Rewards in trajectory using (Product of probabilities of chosen action ) * reward for given action.
 Derivative is computed in your RL network to find the trajectory which computes the best reward
 
-**Log derivative trick** -> The log derivatives simplifies taking derivaties using the modified version of expectation. (Need to do more research - but based on further review , for the POC we donot need to go deep into the derivatives/calculations) 
+**Log derivative trick** -> The log derivatives simplifies taking derivaties using the modified version of expectation. 
 
-**Policy Gradient** - Using log derivative trick to use gradient ascent algorithm to go over the 
+Intuition - Without log derivative, taking gradient of expectation is hard since there could be continous bound of trajectories.
+So what log derivatives proves is - if we sample from environment (using monte carlo/random process) taking derivaties of the samples is actually similar to derivative of the expectation of environment.
+
+So basically , we donot need to look at the entire list of trajectories , but just sample and compute gradient, sample and compute gradient of observed sample and as it approaches n - it would be equivalent to true expectation.
+
+**Policy Gradient** - Using log derivative trick to use gradient ascent algorithm to go over in the direction of maximum rewards . 
 
 # High Level Architecture
 <img width="476" alt="Screen Shot 2023-04-10 at 8 17 59 PM" src="https://user-images.githubusercontent.com/117534317/231027950-39b5e0c7-d826-4980-abcb-6a28443e73ed.png">
+
+
 
 
 
