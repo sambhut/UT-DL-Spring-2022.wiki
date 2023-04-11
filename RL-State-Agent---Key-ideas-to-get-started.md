@@ -80,6 +80,7 @@ Derivative is computed in your RL network to find the trajectory which computes 
 
 **Log derivative trick** -> The log derivatives simplifies taking derivaties using the modified version of expectation. (Need to do more research - but based on further review , for the POC we donot need to go deep into the derivatives/calculations) 
 
+**Policy Gradient** - Using log derivative trick to use gradient ascent algorithm to go over the 
 
 # High Level Architecture
 <img width="476" alt="Screen Shot 2023-04-10 at 8 17 59 PM" src="https://user-images.githubusercontent.com/117534317/231027950-39b5e0c7-d826-4980-abcb-6a28443e73ed.png">
