@@ -73,7 +73,20 @@ There are techniques such as Model based learning , but it seems like those are 
 We will focus on Model free learning.
 In model free learning - we can eliminate taking the gradient by doing a small repurpose of objective function by so called - Log derivative trick. Great explanation in lecture video !!! 
 
-The intuition behind log derivative trick is - this will help us do some weighting of probablities - that way the training can optimize or look at the rate of change(derivative) with respect to the probability.
+Key points:
+
+**Expected reward** = Sum of all Action-Rewards in trajectory using (Product of probabilities of chosen action ) * reward for given action.
+Derivative is computed in your RL network to find the trajectory which computes the best reward
+
+**Log derivative trick** -> The log derivatives simplifies taking derivaties using the modified version of expectation. (Need to do more research - but based on further review , for the POC we donot need to go deep into the derivatives/calculations) 
+
+
+# High Level Architecture
+<img width="476" alt="Screen Shot 2023-04-10 at 8 17 59 PM" src="https://user-images.githubusercontent.com/117534317/231027950-39b5e0c7-d826-4980-abcb-6a28443e73ed.png">
+
+
+
+
 
 
 
