@@ -15,7 +15,11 @@ In RL NN learns to take the best action based on the current state of the enviro
 
 <img width="672" alt="Screen Shot 2023-04-10 at 12 59 14 PM" src="https://user-images.githubusercontent.com/117534317/230951895-81cc45f9-b5ab-42f7-a607-2a664a3461d7.png">
 
+* dsgsdh
 
+* sssdhsdh
+
+* sdhsdh
 
 
 
