@@ -11,8 +11,11 @@ RL focuses on learning through interaction with the environment. Its an iteracti
 In SL NN learns to identify patterns and take action based on set of training examples it has seen.
 In RL NN learns to take the best action based on the current state of the environment.
 
+
 <img width="672" alt="Screen Shot 2023-04-10 at 12 59 14 PM" src="https://user-images.githubusercontent.com/117534317/230951895-81cc45f9-b5ab-42f7-a607-2a664a3461d7.png">
-![Screen Shot 2023-04-30 at 1 05 07 PM](https://user-images.githubusercontent.com/117534317/235366542-2ad7344c-46a1-4aaf-9735-588790f20966.png)
+
+
+
 
 
 # Key Concepts:
